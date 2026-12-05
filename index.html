@@ -1,0 +1,1905 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pınar Güzellik Merkezi Düzce Merkez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #FAF7F2;
+      color: #231F1D;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .top-strip {
+      background-color: #FAF7F2;
+      color: #231F1D;
+      padding: 7px 20px;
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.2px;
+      border-bottom: 1px solid rgba(35, 31, 29, 0.08);
+    }
+
+    .top-strip .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .top-strip .address {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .header {
+      background-color: #FAF7F2;
+      padding: 24px 20px;
+      border-bottom: 1px solid rgba(35, 31, 29, 0.06);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .logo-mark {
+      width: 42px;
+      height: 42px;
+      background-color: #1A1A1A;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: #FFFFFF;
+      letter-spacing: 1px;
+    }
+
+    .logo-text {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 24px;
+      font-weight: 600;
+      font-style: italic;
+      color: #1A1A1A;
+      letter-spacing: 0.5px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-shrink: 0;
+    }
+
+    .nav a {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      color: #231F1D;
+      text-decoration: none;
+      padding: 8px 0;
+      position: relative;
+      transition: color 0.25s ease;
+    }
+
+    .nav a:hover {
+      color: #B08D57;
+    }
+
+    .nav a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 1.5px;
+      background-color: #B08D57;
+      transition: width 0.25s ease;
+    }
+
+    .nav a:hover::after {
+      width: 100%;
+    }
+
+    .nav .contact {
+      font-size: 14px;
+      font-weight: 400;
+      color: #231F1D;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .nav .contact:hover {
+      color: #B08D57;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background-color: #231F1D;
+      border-radius: 2px;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: flex;
+      }
+
+      .nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background-color: #FAF7F2;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding: 20px;
+        gap: 24px;
+        box-shadow: -4px 0 20px rgba(35, 31, 29, 0.08);
+        transition: right 0.3s ease;
+        z-index: 101;
+        border-left: 1px solid rgba(35, 31, 29, 0.06);
+      }
+
+      .nav.open {
+        right: 0;
+      }
+
+      .nav a {
+        font-size: 17px;
+        padding: 12px 0;
+        width: 100%;
+      }
+
+      .nav a::after {
+        display: none;
+      }
+    }
+    /* Hero */
+    .hero {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 80px 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-eyebrow {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #B08D57;
+      margin-bottom: 24px;
+    }
+
+    .hero-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 62px;
+      font-weight: 400;
+      line-height: 1.05;
+      color: #231F1D;
+      margin-bottom: 24px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: #B08D57;
+    }
+
+    .hero-desc {
+      font-size: 17px;
+      font-weight: 300;
+      color: #5a524d;
+      max-width: 460px;
+      margin-bottom: 36px;
+    }
+
+    .hero-cta {
+      display: inline-block;
+      background-color: #231F1D;
+      color: #FAF7F2;
+      text-decoration: none;
+      padding: 16px 36px;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      border-radius: 2px;
+      transition: background-color 0.25s ease;
+    }
+
+    .hero-cta:hover {
+      background-color: #B08D57;
+    }
+
+    .hero-image {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4/5;
+      max-width: 480px;
+      margin-left: auto;
+      border-radius: 999px 999px 0 0;
+      overflow: hidden;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .hero-image:hover img {
+      transform: scale(1.05);
+    }
+
+    /* Services */
+    .services {
+      background-color: #F3EEE5;
+      padding: 100px 20px;
+    }
+
+    .services .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-eyebrow {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #B08D57;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 46px;
+      font-weight: 400;
+      line-height: 1.1;
+      color: #231F1D;
+      margin-bottom: 56px;
+      max-width: 520px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .service-card {
+      background-color: #FAF7F2;
+      padding: 40px 36px;
+      border: 1px solid rgba(35, 31, 29, 0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(35, 31, 29, 0.06);
+    }
+
+    .service-num {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 28px;
+      font-style: italic;
+      color: #B08D57;
+      margin-bottom: 20px;
+    }
+
+    .service-name {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 26px;
+      font-weight: 600;
+      color: #231F1D;
+      margin-bottom: 12px;
+    }
+
+    .service-desc {
+      font-size: 15px;
+      font-weight: 300;
+      color: #5a524d;
+      margin-bottom: 24px;
+    }
+
+    .service-link {
+      font-size: 13px;
+      font-weight: 500;
+      color: #B08D57;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid transparent;
+      padding-bottom: 2px;
+      transition: border-color 0.25s ease;
+    }
+
+    .service-link:hover {
+      border-color: #B08D57;
+    }
+
+    /* Gallery */
+    .gallery {
+      padding: 100px 20px;
+      background-color: #FAF7F2;
+    }
+
+    .gallery .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .gallery .section-title {
+      margin-bottom: 48px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .gallery-item {
+      margin: 0;
+    }
+
+    .gallery-image {
+      aspect-ratio: 4/3;
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      background-color: #e8dcc8;
+    }
+
+    .gallery-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .gallery-item:hover .gallery-image img {
+      transform: scale(1.05);
+    }
+
+    .gallery-caption {
+      font-size: 14px;
+      font-weight: 400;
+      color: #5a524d;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .gallery-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Testimonials */
+    .testimonials {
+      padding: 100px 20px;
+      background-color: #F3EEE5;
+    }
+
+    .testimonials .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .testimonials .section-title {
+      margin-bottom: 48px;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .testimonial-card {
+      background-color: #FAF7F2;
+      padding: 36px 32px;
+      border: 1px solid rgba(35, 31, 29, 0.06);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(35, 31, 29, 0.06);
+    }
+
+    .testimonial-stars {
+      font-size: 16px;
+      letter-spacing: 2px;
+      color: #B08D57;
+      margin-bottom: 16px;
+      line-height: 1;
+    }
+
+    .testimonial-text {
+      font-size: 15px;
+      font-weight: 300;
+      color: #5a524d;
+      line-height: 1.7;
+      flex: 1;
+      margin-bottom: 20px;
+    }
+
+    .testimonial-author {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .author-name {
+      font-size: 14px;
+      font-weight: 500;
+      color: #231F1D;
+    }
+
+    .author-location {
+      font-size: 13px;
+      font-weight: 300;
+      color: #B08D57;
+    }
+
+    @media (max-width: 900px) {
+      .testimonials-grid { grid-template-columns: 1fr; }
+    }
+
+    /* FAQ */
+    .faq {
+      padding: 100px 20px;
+      background-color: #FAF7F2;
+    }
+
+    .faq .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq .section-title {
+      margin-bottom: 40px;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .faq-item {
+      background-color: #F3EEE5;
+      border: 1px solid rgba(35, 31, 29, 0.06);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: #231F1D;
+      transition: background-color 0.25s ease;
+    }
+
+    .faq-question:hover {
+      background-color: rgba(35, 31, 29, 0.02);
+    }
+
+    .faq-question:focus {
+      outline: 2px solid #B08D57;
+      outline-offset: -2px;
+    }
+
+    .faq-icon {
+      font-size: 20px;
+      font-weight: 600;
+      color: #B08D57;
+      flex-shrink: 0;
+      margin-left: 16px;
+      transition: transform 0.25s ease;
+    }
+
+    .faq-item[open] .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      padding: 0 24px 24px;
+      animation: faqSlide 0.3s ease;
+    }
+
+    @keyframes faqSlide {
+      from { opacity: 0; transform: translateY(-8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .faq-answer p {
+      font-size: 15px;
+      font-weight: 300;
+      color: #5a524d;
+      line-height: 1.7;
+    }
+
+    /* Approach */
+    .approach {
+      padding: 100px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+      margin-top: 16px;
+    }
+
+    .approach-left .section-title {
+      margin-bottom: 24px;
+    }
+
+    .approach-text {
+      font-size: 16px;
+      font-weight: 300;
+      color: #5a524d;
+      max-width: 440px;
+    }
+
+    .approach-items {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .approach-item {
+      border-left: 2px solid #B08D57;
+      padding-left: 24px;
+    }
+
+    .approach-item h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: #231F1D;
+      margin-bottom: 8px;
+    }
+
+    .approach-item p {
+      font-size: 15px;
+      font-weight: 300;
+      color: #5a524d;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 50px 20px;
+      }
+      .hero-title { font-size: 44px; }
+      .hero-image { max-width: 360px; margin: 0 auto; }
+      .services-grid { grid-template-columns: 1fr; }
+      .approach-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+    /* Randevu & Iletisim */
+    .contact-section {
+      background-color: #231F1D;
+      color: #FAF7F2;
+      padding: 100px 20px;
+    }
+    .contact-section .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+    .contact-info h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 42px;
+      font-weight: 400;
+      margin-bottom: 24px;
+      color: #FAF7F2;
+    }
+    .contact-info p {
+      font-size: 15px;
+      font-weight: 300;
+      color: rgba(250,247,242,0.75);
+      margin-bottom: 28px;
+      max-width: 420px;
+    }
+    .contact-block {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+      font-size: 15px;
+      color: #FAF7F2;
+    }
+    .contact-block .icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: rgba(176,141,87,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .maps-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      border: 1px solid #B08D57;
+      color: #B08D57;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    .maps-btn:hover { background-color: #B08D57; color: #231F1D; }
+    .contact-form {
+      background-color: rgba(250,247,242,0.04);
+      padding: 36px;
+      border: 1px solid rgba(250,247,242,0.1);
+    }
+    .contact-form label {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(250,247,242,0.7);
+      margin-bottom: 8px;
+    }
+    .contact-form input,
+    .contact-form select {
+      width: 100%;
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      background-color: rgba(250,247,242,0.06);
+      border: 1px solid rgba(250,247,242,0.15);
+      color: #FAF7F2;
+      font-family: inherit;
+      font-size: 14px;
+    }
+    .contact-form input:focus,
+    .contact-form select:focus { outline: none; border-color: #B08D57; }
+    .contact-form select option { color: #231F1D; }
+    .submit-btn {
+      width: 100%;
+      padding: 14px;
+      background-color: #B08D57;
+      color: #231F1D;
+      border: none;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: background-color 0.25s ease;
+    }
+    .submit-btn:hover { background-color: #FAF7F2; }
+    .wa-fixed {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      background-color: #25D366;
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 20px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    @media (max-width: 900px) {
+      .contact-section .container { grid-template-columns: 1fr; gap: 40px; }
+    }
+    @media (max-width: 480px) {
+      .wa-fixed { right: 16px; bottom: 16px; padding: 12px 16px; font-size: 13px; }
+    }
+    .service-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 40px;
+      border-bottom: 1px solid rgba(35,31,29,0.1);
+      padding-bottom: 12px;
+    }
+    .service-tab {
+      background: transparent;
+      border: 1px solid transparent;
+      padding: 10px 20px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      color: #5a524d;
+      cursor: pointer;
+      border-radius: 999px;
+      transition: all 0.25s ease;
+    }
+    .service-tab:hover { color: #231F1D; }
+    .service-tab.active {
+      background-color: #231F1D;
+      color: #FAF7F2;
+      border-color: #231F1D;
+    }
+    .service-panels { position: relative; }
+    .service-panel {
+      display: none;
+      flex-direction: column;
+      gap: 16px;
+      animation: panelFade 0.35s ease;
+    }
+    .service-panel.active { display: flex; }
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .service-row {
+      background-color: #FAF7F2;
+      border: 1px solid rgba(35,31,29,0.06);
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .service-row:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(35,31,29,0.05);
+    }
+    .service-row-main { flex: 1; }
+    .service-row-name {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: #231F1D;
+      margin-bottom: 6px;
+    }
+    .service-row-desc {
+      font-size: 14px;
+      font-weight: 300;
+      color: #5a524d;
+      line-height: 1.6;
+    }
+    .service-row-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .service-duration {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      color: #B08D57;
+    }
+    .service-row-link {
+      font-size: 13px;
+      font-weight: 500;
+      color: #231F1D;
+      text-decoration: none;
+      border-bottom: 1px solid #B08D57;
+      padding-bottom: 2px;
+      transition: color 0.25s ease;
+    }
+    .service-row-link:hover { color: #B08D57; }
+
+    /* Microblading Vitrini */
+    .microblading-showcase {
+      background: linear-gradient(180deg, #FAF7F2 0%, #F3EEE5 100%);
+      padding: 100px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .microblading-showcase::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(ellipse at 30% 20%, rgba(176, 141, 87, 0.08) 0%, transparent 50%),
+                  radial-gradient(ellipse at 70% 80%, rgba(92, 64, 51, 0.06) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .microblading-showcase .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+    .microblading-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .microblading-content {
+      padding-right: 40px;
+    }
+    .microblading-eyebrow {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #B08D57;
+      margin-bottom: 16px;
+      display: block;
+    }
+    .microblading-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 46px;
+      font-weight: 400;
+      line-height: 1.1;
+      color: #231F1D;
+      margin-bottom: 24px;
+    }
+    .microblading-title em {
+      font-style: italic;
+      color: #5C4033;
+    }
+    .microblading-desc {
+      font-size: 17px;
+      font-weight: 300;
+      color: #5a524d;
+      line-height: 1.7;
+      margin-bottom: 32px;
+      max-width: 480px;
+    }
+    .microblading-features {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+    .microblading-feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px 20px;
+      background: rgba(250, 247, 242, 0.7);
+      border: 1px solid rgba(92, 64, 51, 0.12);
+      border-radius: 4px;
+      transition: all 0.25s ease;
+    }
+    .microblading-feature:hover {
+      border-color: rgba(92, 64, 51, 0.25);
+      background: rgba(250, 247, 242, 0.9);
+    }
+    .feature-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #5C4033 0%, #3D2B1F 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #FAF7F2;
+      font-size: 14px;
+    }
+    .feature-text {
+      font-size: 14px;
+      font-weight: 400;
+      color: #3D2B1F;
+      line-height: 1.5;
+    }
+    .microblading-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 32px;
+      background: linear-gradient(135deg, #5C4033 0%, #3D2B1F 100%);
+      color: #FAF7F2;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      border-radius: 2px;
+      transition: all 0.25s ease;
+      border: none;
+      cursor: pointer;
+    }
+    .microblading-cta:hover {
+      background: linear-gradient(135deg, #3D2B1F 0%, #2D1F18 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(61, 43, 31, 0.3);
+    }
+    .microblading-image {
+      position: relative;
+      aspect-ratio: 4/5;
+      border-radius: 999px 999px 0 0;
+      overflow: hidden;
+      box-shadow: 0 24px 48px rgba(35, 31, 29, 0.12);
+    }
+    .microblading-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s ease;
+    }
+    .microblading-image:hover img {
+      transform: scale(1.05);
+    }
+    .microblading-badge {
+      position: absolute;
+      bottom: 24px;
+      right: 24px;
+      background: rgba(250, 247, 242, 0.95);
+      backdrop-filter: blur(8px);
+      padding: 16px 20px;
+      border-radius: 8px;
+      border: 1px solid rgba(92, 64, 51, 0.15);
+      box-shadow: 0 8px 24px rgba(35, 31, 29, 0.1);
+    }
+    .badge-label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #B08D57;
+      margin-bottom: 4px;
+    }
+    .badge-value {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 28px;
+      font-weight: 600;
+      color: #3D2B1F;
+      line-height: 1;
+    }
+
+    @media (max-width: 900px) {
+      .microblading-grid { grid-template-columns: 1fr; gap: 40px; }
+      .microblading-content { padding-right: 0; }
+      .microblading-title { font-size: 36px; }
+      .microblading-image { max-width: 400px; margin: 0 auto; }
+    }
+
+    /* Packages */
+    .packages {
+      background-color: #F3EEE5;
+      padding: 100px 20px;
+      position: relative;
+    }
+
+    /* Calismalarimiz (Our Works) */
+    .works {
+      background-color: #FAF7F2;
+      padding: 100px 20px;
+    }
+    .works .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 16px;
+    }
+    .work-card {
+      background-color: #FAF7F2;
+      border: 1px solid rgba(35, 31, 29, 0.06);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .work-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(35, 31, 29, 0.08);
+    }
+    .work-image {
+      aspect-ratio: 4/5;
+      overflow: hidden;
+      background-color: #e8dcc8;
+    }
+    .work-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .work-card:hover .work-image img {
+      transform: scale(1.05);
+    }
+    .work-content {
+      padding: 24px 20px;
+    }
+    .work-category {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #B08D57;
+      margin-bottom: 8px;
+      display: block;
+    }
+    .work-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: #231F1D;
+      margin-bottom: 6px;
+      line-height: 1.2;
+    }
+    .work-desc {
+      font-size: 13px;
+      font-weight: 300;
+      color: #5a524d;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 1024px) {
+      .works-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .works-grid { grid-template-columns: 1fr; }
+    }
+    .packages .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+      margin-top: 16px;
+    }
+    .package-card {
+      background-color: #FAF7F2;
+      border: 1px solid rgba(35,31,29,0.06);
+      padding: 32px 28px;
+      border-radius: 4px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .package-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(35,31,29,0.06);
+    }
+    .package-name {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 24px;
+      font-weight: 600;
+      color: #231F1D;
+      margin-bottom: 8px;
+    }
+    .package-price {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 30px;
+      font-weight: 600;
+      color: #B08D57;
+      margin-bottom: 16px;
+    }
+    .package-price span {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      color: #5a524d;
+    }
+    .package-includes {
+      font-size: 15px;
+      font-weight: 300;
+      color: #5a524d;
+      line-height: 1.7;
+      margin-bottom: 20px;
+      flex: 1;
+    }
+    .package-note {
+      font-size: 13px;
+      font-weight: 400;
+      color: #5a524d;
+      font-style: italic;
+      line-height: 1.6;
+      margin-bottom: 24px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(35,31,29,0.06);
+    }
+    .package-btn {
+      display: inline-block;
+      background-color: #231F1D;
+      color: #FAF7F2;
+      text-decoration: none;
+      padding: 14px 24px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      text-align: center;
+      border-radius: 2px;
+      transition: background-color 0.25s ease;
+    }
+    .package-btn:hover {
+      background-color: #B08D57;
+    }
+    @media (max-width: 768px) {
+      .service-row { flex-direction: column; align-items: flex-start; }
+      .service-row-meta { align-items: flex-start; flex-direction: row; gap: 16px; }
+    }
+  </style>
+<body>
+
+  <div class="top-strip">
+    <div class="container">
+      <div class="address">
+        <span>📍</span>
+        <span>Duzce Merkez Camikebir Mah. Adem Tozan Is Merkezi Kat:3</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <a href="#" class="logo" aria-label="Pınar Güzellik Merkezi ana sayfa">
+        <div class="logo-mark" aria-hidden="true">PA</div>
+        <div class="logo-text">Pınar Güzellik Merkezi</div>
+      </a>
+
+      <nav class="nav" aria-label="Ana menu">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#hakkimizda">Hakkimizda</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#yorumlar">Yorumlar</a>
+        <a href="#randevu">Randevu</a>
+        <button class="contact" aria-label="Iletisim icin tiklayin">
+          <span>📞</span>
+          Iletisim
+        </button>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="hero-eyebrow">Duzce Merkez Butik Bakim Studyosu</div>
+        <h1 class="hero-title">Cildinize <em>deger</em> katan, sakin ve ozenli bir bakim deneyimi.</h1>
+        <p class="hero-desc">Her cilt farklidir. Bu nedenle her bakım, kişisel analiz ve sabırlı bir uygulama ile başlar. Pınar Güzellik Merkezi'nde kendinize ayırdığınız zamanı güvenle değerlendirin.</p>
+        <a href="https://wa.me/905301586981?text=Merhaba%2C%20randevu%20olusturmak%20istiyorum." class="hero-cta" target="_blank" rel="noopener">WhatsApp Randevu Olustur</a>
+      </div>
+      <div class="hero-image" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=85" alt="Pınar Güzellik Merkezi - Butik bakım stüdyosu" loading="eager">
+      </div>
+    </section>
+
+    <section class="services" id="hizmetler">
+      <div class="container">
+        <div class="section-eyebrow">Hizmetlerimiz</div>
+        <h2 class="section-title">İhtiyacınıza göre şekillenen bakım ve uygulamalar.</h2>
+        <div class="service-tabs" role="tablist">
+          <button class="service-tab active" data-tab="cilt" role="tab" aria-selected="true">Cilt Bakımı</button>
+          <button class="service-tab" data-tab="lazer" role="tab" aria-selected="false">Lazer Epilasyon</button>
+          <button class="service-tab" data-tab="tirnak" role="tab" aria-selected="false">Tırnak & Manikür</button>
+          <button class="service-tab" data-tab="kas" role="tab" aria-selected="false">Kaş & Kirpik</button>
+          <button class="service-tab" data-tab="all" role="tab" aria-selected="false">Tümünü Gör</button>
+        </div>
+        <div class="service-panels">
+          <div class="service-panel active" data-panel="cilt">
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Profesyonel Cilt Bakımı</h3>
+                <p class="service-row-desc">Cilt tipinize uygun, adım adım uygulanan derin temizlik ve nemlendirme bakımı.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">50-60 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Profesyonel Cilt Bakımı">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Akne ve Leke Bakımı</h3>
+                <p class="service-row-desc">Ciltte biriken sebum ve ölü hücreleri temizleyerek gözenek görünümünü azaltmaya yardımcı bakım.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">60-75 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Akne ve Leke Bakımı">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">G5 Bölgesel İncelme</h3>
+                <p class="service-row-desc">Belirli bölgelerdeki cilt yapısını yumuşatarak, inceleme ve şekillendirme desteği sağlayan regional bakım uygulaması.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">40-50 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="G5 Bölgesel İncelme">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Akne Protokolu</h3>
+                <p class="service-row-desc">Akne ihtiyacı olan ciltlerde adım adım temizleme ve yatışına yönelik bakım protokolü.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">60-75 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Akne Protokolu">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Leke Protokolu</h3>
+                <p class="service-row-desc">Pigmentasyon ve cilt tonu eşitsizliğini gölgelemeye yönelik, kış mevsiminde tercih edilen bakım serisi.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">50-60 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Leke Protokolu">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Cilt Yenilenme Bakımı</h3>
+                <p class="service-row-desc">Ciltin yenilenmesini destekleyici, nemli ve canlandırıcı bir bakım uygulaması.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">50-60 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Cilt Yenilenme Bakımı">Randevu Al</a>
+              </div>
+            </div>
+          </div>
+          <div class="service-panel" data-panel="lazer">
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Lazer Epilasyon</h3>
+                <p class="service-row-desc">Güvenli ve konforlu seanslarla kalıcı sonuçlara yönelik uygulama.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">15-45 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Lazer Epilasyon">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Cimbizli Epilasyon</h3>
+                <p class="service-row-desc">Hassas bölgelerde ince cilt yapısına uygun, hassas bir epilasyon yöntemi.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">20-40 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Cimbizli Epilasyon">Randevu Al</a>
+              </div>
+            </div>
+          </div>
+          <div class="service-panel" data-panel="tirnak">
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Protez Tırnak ve Kalıcı Oje</h3>
+                <p class="service-row-desc">Doğal görünümlü, dayanıklı ve özenle hazırlanan tırnak uygulamaları.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">90-120 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Protez Tırnak ve Kalıcı Oje">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Manikür ve Pedikür</h3>
+                <p class="service-row-desc">Tırnak eti bakımı, şekillendirme ve bakım odaklı el ve ayak uygulaması.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">45-60 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Manikür ve Pedikür">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Jel Güçlendirme</h3>
+                <p class="service-row-desc">Tırnak yapısını güçlendiren, doğal görünümde jel tabanlı güçlendirme uygulaması.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">30-40 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Jel Güçlendirme">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Gel Manikür</h3>
+                <p class="service-row-desc">Uzun süren parlaklık sağlayan, tırnaktan bozulmayan gel manikür uygulaması.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">40-50 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Gel Manikür">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Parafin Manikür</h3>
+                <p class="service-row-desc">El cildini sıcak parafinle yumuşatan, nemli ve rahatlatıcı manikür uygulaması.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">30-40 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Parafin Manikür">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Hijyenik Pedikür</h3>
+                <p class="service-row-desc">Ayak tırnak ve cilt bakımına odaklanan hijyenik ve özenli pedikür uygulaması.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">40-50 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Hijyenik Pedikür">Randevu Al</a>
+              </div>
+            </div>
+          </div>
+          <div class="service-panel" data-panel="kas">
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">İpek Kirpik ve Kaş Tasarımı</h3>
+                <p class="service-row-desc">Yüz hatlarınıza uyumlu, doğal ve dengeli bir bakış tasarımı.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">60-90 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="İpek Kirpik ve Kaş Tasarımı">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Kirpik Lifting</h3>
+                <p class="service-row-desc">Kirpiklerin yukarı kaldırılmış ve açılmış görünümünü sağlayan kalıcı lifting uygulaması.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">45-60 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Kirpik Lifting">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Kaş Laminasyon</h3>
+                <p class="service-row-desc">Kaşlarınızı şekillendiren, düzenli ve bakımlı bir görünüm kazandıran laminasyon uygulaması.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">45-60 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Kaş Laminasyon">Randevu Al</a>
+              </div>
+            </div>
+            <div class="service-row">
+              <div class="service-row-main">
+                <h3 class="service-row-name">Kalıcı Göz Kalemi İşareti</h3>
+                <p class="service-row-desc">Göz kalemi efektiyle kalıcı ve doğal görünen işaret uygulaması.</p>
+              </div>
+              <div class="service-row-meta">
+                <span class="service-duration">60-90 dk</span>
+                <a href="#randevu" class="service-row-link" data-service="Kalıcı Göz Kalemi İşareti">Randevu Al</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="microblading-showcase" id="microblading">
+      <div class="container">
+        <div class="microblading-grid">
+          <div class="microblading-content">
+            <span class="microblading-eyebrow">Uzmanlık Alanımız</span>
+            <h2 class="microblading-title">Microblading ile <em>doğal ve kalıcı</em> kaş tasarımı</h2>
+            <p class="microblading-desc">Yüz hatlarınıza ve altın orana uygun, kil teknigiyle cizilen ince dokunuslarla doğal kaşlarınızın birebir aynısı gibi görünen, 12-18 ay kalıcı doğal bir çözüm. Her dokunuş, cilt tonunuza özel organik pigmentlerle özenle işlenir.</p>
+            <div class="microblading-features">
+              <div class="microblading-feature">
+                <span class="feature-icon">✦</span>
+                <span class="feature-text">Altın oran ve yüz simetriisine göre bireysel kaş haritası</span>
+              </div>
+              <div class="microblading-feature">
+                <span class="feature-icon">✦</span>
+                <span class="feature-text">Hipoallerjenik, organik pigmentler; cilt tonunuza özel renk formülasyonu</span>
+              </div>
+              <div class="microblading-feature">
+                <span class="feature-icon">✦</span>
+                <span class="feature-text">Steril, tek kullanımlık iğneler; klinik hijyen standartlarında uygulama</span>
+              </div>
+              <div class="microblading-feature">
+                <span class="feature-icon">✦</span>
+                <span class="feature-text">1 yıl içinde ücretsiz retuş seansı ile renk canlılığı garanti</span>
+              </div>
+            </div>
+            <button class="microblading-cta" onclick="paketSec('Microblading')">
+              <span>Paket Seç ve Randevu Al</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+          <div class="microblading-image">
+            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format" alt="Microblading uzmanı uygulama yaparken" loading="eager">
+            <div class="microblading-badge">
+              <div class="badge-label">Uzmanlık Süresi</div>
+              <div class="badge-value">8+ Yıl</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="packages" id="paketler">
+      <div class="container">
+        <div class="section-eyebrow">Kişisel Rutininize Özel Seçimler</div>
+        <h2 class="section-title">Kisisel rutininize uygun secimler.</h2>
+        <div class="packages-grid">
+          <article class="package-card">
+            <h3 class="package-name">Zarif Dokunuş</h3>
+            <div class="package-price">1.200 <span>TL</span></div>
+            <p class="package-includes">Jel Guclendirme + Kalici Oje + Manikur + Altin Oran Kas Tasarim</p>
+            <a href="https://wa.me/905301586981?text=Merhaba,%20Zarif%20Dokunus%20paketi%20(1.200%20TL)%20secmek%20istiyorum.%20Randevu%20talep%20ediyorum." class="package-btn" target="_blank" rel="noopener">Bu Paketi Sec (WhatsApp)</a>
+          </article>
+          <article class="package-card">
+            <h3 class="package-name">Bakış & El Ritüeli</h3>
+            <div class="package-price">1.500 <span>TL</span></div>
+            <p class="package-includes">Jel Guclendirme + Kalici Oje + Manikur + Kirpik Lifting veya Kas Laminasyon</p>
+            <a href="https://wa.me/905301586981?text=Merhaba,%20Bakis%20%26%20El%20Ritueli%20paketi%20(1.500%20TL)%20secmek%20istiyorum.%20Randevu%20talep%20ediyorum." class="package-btn" target="_blank" rel="noopener">Bu Paketi Sec (WhatsApp)</a>
+          </article>
+          <article class="package-card">
+            <h3 class="package-name">Yenilenme & Işıltı</h3>
+            <div class="package-price">1.900 <span>TL</span></div>
+            <p class="package-includes">Protez Tirnak + Kalici Oje + Manikur + Klasik Cilt Bakimi</p>
+            <a href="https://wa.me/905301586981?text=Merhaba,%20Yenilenme%20%26%20Isilti%20paketi%20(1.900%20TL)%20secmek%20istiyorum.%20Randevu%20talep%20ediyorum." class="package-btn" target="_blank" rel="noopener">Bu Paketi Sec (WhatsApp)</a>
+          </article>
+          <article class="package-card">
+            <h3 class="package-name">Tam Bakım Signature</h3>
+            <div class="package-price">2.250 <span>TL</span></div>
+            <p class="package-includes">Kas Laminasyon + Kirpik Lifting + Jel Guclendirme + Kalici Oje + Manikur</p>
+            <a href="https://wa.me/905301586981?text=Merhaba,%20Tam%20Bakim%20Signature%20paketi%20(2.250%20TL)%20secmek%20istiyorum.%20Randevu%20talep%20ediyorum." class="package-btn" target="_blank" rel="noopener">Bu Paketi Sec (WhatsApp)</a>
+          </article>
+        </div>
+        <p class="package-note">Dilediginiz paketlerdeki islemleri dilediginiz baska bir islemle ucret farkiyla degistirerek kisisel rutininize gore ozellestirebilirsiniz.</p>
+      </div>
+    </section>
+
+    <section class="works" id="calismalarimiz">
+      <div class="container">
+        <div class="section-eyebrow">Portföy</div>
+        <h2 class="section-title">Çalışmalarımız</h2>
+        <div class="works-grid">
+          <article class="work-card">
+            <div class="work-image">
+              <img src="WhatsApp Image 2026-12-04 at 04.24.07.jpeg" alt="Baby Boomer Jel" loading="lazy">
+            </div>
+            <div class="work-content">
+              <span class="work-category">Jel</span>
+              <h3 class="work-title">Baby Boomer Jel</h3>
+              <p class="work-desc">Doğal görünümlü, dayanıklı ve özenle hazırlanan jel uygulaması</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-image">
+              <img src="WhatsApp Image 2026-12-04 at 04.24.07 (1).jpeg" alt="Öncesi Sonrası Protez Tırnak" loading="lazy">
+            </div>
+            <div class="work-content">
+              <span class="work-category">Tırnak</span>
+              <h3 class="work-title">Öncesi Sonrası Protez Tırnak</h3>
+              <p class="work-desc">Doğal görünümlü, dayanıklı ve bireysel şekillendirme</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-image">
+              <img src="WhatsApp Image 2026-12-04 at 04.24.06.jpeg" alt="Doğal Jel Güçlendirme" loading="lazy">
+            </div>
+            <div class="work-content">
+              <span class="work-category">Jel</span>
+              <h3 class="work-title">Doğal Jel Güçlendirme</h3>
+              <p class="work-desc">Tırnak yapısını güçlendiren, doğal görünümde jel tabanlı bakım</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-image">
+              <img src="WhatsApp Image 2026-12-04 at 04.24.06 (4).jpeg" alt="İpek Kirpik Tasarımı" loading="lazy">
+            </div>
+            <div class="work-content">
+              <span class="work-category">Kirpik</span>
+              <h3 class="work-title">İpek Kirpik Tasarımı</h3>
+              <p class="work-desc">Yüz hatlarınıza uyumlu, doğal ve dengeli bir bakış tasarımı</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-image">
+              <img src="WhatsApp Image 2026-12-04 at 04.24.06 (3).jpeg" alt="Minimalist Gold Nail Art" loading="lazy">
+            </div>
+            <div class="work-content">
+              <span class="work-category">Tırnak</span>
+              <h3 class="work-title">Minimalist Gold Nail Art</h3>
+              <p class="work-desc">Güvenli seanslarla kalıcı sonuç, cilt dostu uygulama</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-image">
+              <img src="WhatsApp Image 2026-12-04 at 04.24.06 (2).jpeg" alt="Doğal Hacimli Kirpik" loading="lazy">
+            </div>
+            <div class="work-content">
+              <span class="work-category">Kirpik & Kaş</span>
+              <h3 class="work-title">Doğal Hacimli Kirpik</h3>
+              <p class="work-desc">Yukarı kaldırılmış, açılmış görünümle doğal büyüteç etkisi</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-image">
+              <img src="WhatsApp Image 2026-12-04 at 04.24.06 (1).jpeg" alt="Bordo French Tasarım" loading="lazy">
+            </div>
+            <div class="work-content">
+              <span class="work-category">Tırnak</span>
+              <h3 class="work-title">Bordo French Tasarım</h3>
+               <p class="work-desc">Zarif bordo french gecisleri ve 3D fiyonk detaylariyla ozel tasarim tirnak uygulamasi</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-image">
+              <img src="WhatsApp Image 2026-12-04 at 04.24.05.jpeg" alt="Cat Eye Isıltılı Oje" loading="lazy">
+            </div>
+            <div class="work-content">
+              <span class="work-category">Manikür</span>
+              <h3 class="work-title">Cat Eye Isıltılı Oje</h3>
+              <p class="work-desc">Uzun süre parlaklık, tırnaktan bozulmayan dayanıklılık</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="galeri">
+      <div class="container">
+        <div class="section-eyebrow">Studyo Atmosferi</div>
+        <h2 class="section-title">Uygulama Galerisi</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <div class="gallery-image" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=800&q=85" alt="Profesyonel cilt bakımı kabini" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <span>Profesyonel cilt bakımı kabini</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <div class="gallery-image" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=85" alt="Lazer epilasyon alanı" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <span>Lazer epilasyon alanı</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <div class="gallery-image" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=85" alt="Protez tırnak ve öje istasyonu" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <span>Protez tırnak ve öje istasyonu</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach" id="hakkimizda">
+      <div class="approach-grid">
+        <div class="approach-left">
+          <div class="section-eyebrow">Yaklasimimiz</div>
+          <h2 class="section-title">Hizdan once anlamak, bakimdan once dinlemek.</h2>
+          <p class="approach-text">Her misafirimize ayrilan zaman, kendi ritminde ilerler. Aceleye getirilmeyen seanslar, net aciklamalar ve temiz bir ortam, calisma bicimimizin temelini olusturur.</p>
+        </div>
+        <div class="approach-items">
+          <div class="approach-item">
+            <h3>Kisiye ozel analiz</h3>
+            <p>Bakima baslamadan once cilt yapisi ve ihtiyaci degerlendirilir; uygulama buna gore sekillenir.</p>
+          </div>
+          <div class="approach-item">
+            <h3>Sakin randevu duzeni</h3>
+            <p>Her seans icin yeterli sure ayrilir. Bekleme ve acele hissi olmadan, huzurlu bir ortam sunulur.</p>
+          </div>
+          <div class="approach-item">
+            <h3>Tavizsiz hijyen standartlari</h3>
+            <p>Kullanilan her arac ve yuzey, her seans oncesinde titizlikle hazirlanir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="yorumlar">
+      <div class="container">
+        <div class="section-eyebrow">Misafir Yorumlari</div>
+        <h2 class="section-title">Duzce Merkez'ten gelen sesler</h2>
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 yildiz">★★★★★</div>
+            <p class="testimonial-text">"Hijyen konusunda hic bir endisem kalmadi. Her seans oncesinde kullanilan malzemelerin tek kullanlik oldugunu, cihazlerin onumde sterilizasyon oldugunu gordum. Bu kadar titiz bir yer dusunemiyordum."</p>
+            <footer class="testimonial-author">
+              <span class="author-name">Elif K., 34</span>
+              <span class="author-location">Duzce Merkez</span>
+            </footer>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 yildiz">★★★★★</div>
+            <p class="testimonial-text">"Geldigim anda sadece bir musteri degil, onemli bir misafir gibi hissettim. Cildimin durumunu dinlediler, hic acele etmediler, her adimi acikladilar. Ilgi ve ozen hissettiren nadir yerlerden biri."</p>
+            <footer class="testimonial-author">
+              <span class="author-name">Ayse T., 41</span>
+              <span class="author-location">Duzce Merkez</span>
+            </footer>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 yildiz">★★★★★</div>
+            <p class="testimonial-text">"Lazer epilasyon sonuclari cok hizli gosterdi, ciltim ne kadar yumuşak kaldigina inanamiyorum. Protez tirnaklarimda da haftalarca bozulma yok. Sonuctan cok memnunum, herkese tavsiye ederim."</p>
+            <footer class="testimonial-author">
+              <span class="author-name">Zeynep Y., 29</span>
+              <span class="author-location">Duzce Merkez</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq">
+      <div class="container">
+        <div class="section-eyebrow">Sikca Sorulan Sorular</div>
+        <h2 class="section-title">Merak ettikleriniz icin</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Lazer epilasyon icin kac seans gerekir?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Ortalama 6-8 seans kalici sonuc icin yeterlidir. Cilt rengi, kil kalinligi ve hormon durumuna gore seans sayisi degisebilir. Ilk seanslarda 3-4 hafta, sonralarinda 6-8 hafta arayla devam edilir.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Cilt bakimindan once hangi hazirliklar gerekir?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Randevunuzdan 24 once ciltinizi guz temizleyin, peeling veya cilt acin kullanmayin. Gun gunes koruyucu surun ve guzune maruz kalmayin. Makyajsiz gelmeniz uygulama suresini kisaltir.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Protez tirnak bakimi nasil yapilmali?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Su ile uzun sure temas etmeyin, bulaşik yikarken eldiven kullanin. Tirnaklarinizi acmak, kazimak icin kullanmayin. Haftada bir kesin yagli tirnak cilt bakim surun. 3-4 haftada bir dolgu (bakim) randevusu alin.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Lazer epilasyon cilt rengine gore farkli mi calisir?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Evet, ack cilt-koyu kil yapida en etkili sonuclari verir. Cok koyu ciltler veya cok acik kllerde ozel ayarlamalar gerekebilir. Ilk muayenede cilt tipinize gore en uygun cihaz ve ayar belirlenir.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <section class="contact-section" id="randevu">
+    <div class="container">
+      <div class="contact-info">
+        <h2>Randevu ve Ulasim</h2>
+        <p>Sizin icin en uygun zamani belirleyelim. WhatsApp veya telefon ile aninda iletisime gecin.</p>
+        <div class="contact-block"><div class="icon">💬</div><span>WhatsApp: 0530 158 69 81</span></div>
+        <div class="contact-block"><div class="icon">📞</div><span>Telefon: 0530 158 69 81</span></div>
+        <div class="contact-block"><div class="icon">📍</div><span>Adem Tozan Is Merkezi, Camikebir, Murat Reis Sk. Kat:3, 81010 Duzce Merkez</span></div>
+        <div class="contact-block"><div class="icon">🕐</div><span>Pzt-Cmt 09:00-19:00</span></div>
+        <a class="maps-btn" href="https://www.google.com/maps/search/?api=1&query=Adem+Tozan+Is+Merkezi+Duzce" target="_blank" rel="noopener">Google Haritalarda Ac</a>
+      </div>
+      <form class="contact-form" id="waForm">
+        <label>Ad Soyad</label>
+        <input type="text" id="name" required placeholder="Adiniz Soyadiniz">
+        <label>Hizmet Secimi</label>
+        <select id="service" required>
+          <option value="">Seciniz</option>
+          <option>Paket: Zarif Dokunus</option>
+          <option>Paket: Bakis & El Ritueli</option>
+          <option>Paket: Yenilenme & Isilti</option>
+          <option>Paket: Tam Bakim Signature</option>
+          <option>Microblading Kalici Kas Tasarimi</option>
+          <option>Profesyonel Cilt Bakimi</option>
+          <option>Akne ve Leke Bakimi</option>
+          <option>G5 Bolgesel Incelme</option>
+          <option>Akne Protokolu</option>
+          <option>Leke Protokolu</option>
+          <option>Cilt Yenilenme Bakimi</option>
+          <option>Lazer Epilasyon</option>
+          <option>Cimbizli Epilasyon</option>
+          <option>Protez Tirnak ve Kalici Oje</option>
+          <option>Manikur ve Pedikur</option>
+          <option>Jel Guclendirme</option>
+          <option>Gel Manikur</option>
+          <option>Parafin Manikur</option>
+          <option>Hijyenik Pedikur</option>
+          <option>Ipek Kirpik ve Kas Tasarimi</option>
+          <option>Kirpik Lifting</option>
+          <option>Kas Laminasyon</option>
+          <option>Kalici Goz Kalemi Isareti</option>
+        </select>
+        <label>Tercih Edilen Gun Saat</label>
+        <input type="text" id="time" required placeholder="Orn: Pazartesi 14:00">
+        <button type="submit" class="submit-btn">WhatsApp ile Gonder</button>
+      </form>
+    </div>
+  </section>
+
+  <a class="wa-fixed" href="https://wa.me/905301586981?text=Merhaba%2C%20randevu%20olusturmak%20istiyorum." target="_blank" rel="noopener">💬 WhatsApp Randevu</a>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+
+    document.querySelectorAll('.nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    document.getElementById('waForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const service = document.getElementById('service').value;
+      const time = document.getElementById('time').value.trim();
+      const msg = `Merhaba, randevu talebim:\nAd Soyad: ${name}\nHizmet: ${service}\nTercih: ${time}`;
+      window.open(`https://wa.me/905301586981?text=${encodeURIComponent(msg)}`, '_blank');
+    });
+    // Service tabs
+    const tabs = document.querySelectorAll('.service-tab');
+    const panels = document.querySelectorAll('.service-panel');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+        panels.forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected','true');
+        const panel = document.querySelector(`.service-panel[data-panel="${tab.dataset.tab}"]`);
+        if (panel) panel.classList.add('active');
+      });
+    });
+
+    // Randevu Al links: select service and scroll
+    document.querySelectorAll('.service-row-link').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const svc = link.dataset.service;
+        const sel = document.getElementById('service');
+        if (sel && svc) {
+          // add option if missing
+          let found = [...sel.options].some(o => o.value === svc);
+          if (!found) {
+            const opt = document.createElement('option');
+            opt.value = svc; opt.textContent = svc;
+            sel.appendChild(opt);
+          }
+          sel.value = svc;
+        }
+      });
+    });
+
+    // Microblading paket seçimi -> WhatsApp
+    function paketSec(hizmet) {
+      const mesaj = `Merhaba, ${hizmet} hizmeti için paket bilgisi ve randevu talep ediyorum.`;
+      window.open(`https://wa.me/905301586981?text=${encodeURIComponent(mesaj)}`, '_blank');
+    }
+  </script>
+
+  <script>
+    document.querySelectorAll('.service-row-link').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const card = link.closest('.service-row');
+        const h3 = card ? card.querySelector('h3.service-row-name') : null;
+        const hizmetAdi = h3 ? h3.textContent.trim() : '';
+        const text = `Merhaba, ${hizmetAdi} hakkında bilgi ve randevu almak istiyorum.`;
+        window.open(`https://wa.me/905301586981?text=${encodeURIComponent(text)}`, '_blank');
+      });
+    });
+  </script>
+
+  <script>
+    (function () {
+      var allTab = document.querySelector('.service-tab[data-tab="all"]');
+      var allPanels = document.querySelectorAll('.service-panel[data-panel="cilt"], .service-panel[data-panel="lazer"], .service-panel[data-panel="tirnak"], .service-panel[data-panel="kas"]');
+      if (!allTab) return;
+      allTab.addEventListener('click', function () {
+        allPanels.forEach(function (p) { p.classList.add('active'); });
+      });
+      document.querySelectorAll('.service-tab:not([data-tab="all"])').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          allPanels.forEach(function (p) { p.classList.remove('active'); });
+          var panel = document.querySelector('.service-panel[data-panel="' + tab.dataset.tab + '"]');
+          if (panel) panel.classList.add('active');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
